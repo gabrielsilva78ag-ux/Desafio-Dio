@@ -7,9 +7,34 @@ Projeto criado em Python para verificar portas abertas em uma rede.
 
 ## Execução
 python scanner.py --target 127.0.0.1
-```
-## Teste do Projeto
+import socket
+from datetime import datetime
 
-![Teste do Scanner](<img width="1406" height="865" alt="image" src="https://github.com/user-attachments/assets/0e4c8f59-69e8-4bc1-bc20-594c833ccfe4" />
-)
+target = "127.0.0.1"
+
+print("=" * 40)
+print("       SCANNER DE PORTAS TCP")
+print("=" * 40)
+
+print(f"\nAlvo: {target}")
+print("Iniciando análise...\n")
+
+portas = [21, 22, 80, 443, 3306, 8080]
+
+for porta in portas:
+    conexao = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    conexao.settimeout(1)
+
+    resultado = conexao.connect_ex((target, porta))
+
+    if resultado == 0:
+        print(f"[ABERTA] Porta {porta}")
+    else:
+        print(f"[FECHADA] Porta {porta}")
+
+    conexao.close()
+
+print("\nAnálise finalizada!")
+print("Data:", datetime.now().strftime("%d/%m/%Y %H:%M:%S"))
+
 
