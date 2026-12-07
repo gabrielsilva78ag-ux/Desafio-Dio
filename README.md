@@ -8,4 +8,7 @@ Projeto criado em Python para verificar portas abertas em uma rede.
 ## Execução
 python scanner.py --target 127.0.0.1
 
+# Teste do Projeto
+
+![Teste do Scanner](image.png)
 
