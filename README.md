@@ -8,6 +8,8 @@ Projeto criado em Python para verificar portas abertas em uma rede.
 ## Execução
 python scanner.py --target 127.0.0.1
 ```
-<img width="1406" height="865" alt="image" src="https://github.com/user-attachments/assets/8a780747-d4fb-469b-a71b-ab5618c2912b" />
+## Teste do Projeto
 
+![Teste do Scanner](<img width="1406" height="865" alt="image" src="https://github.com/user-attachments/assets/0e4c8f59-69e8-4bc1-bc20-594c833ccfe4" />
+)
 
